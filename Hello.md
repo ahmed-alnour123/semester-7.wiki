@@ -27,8 +27,19 @@ important points:
 
 ```mermaid
 graph TD;
-    A-->B;
-    A-->C;
+    أحمد-->B;
+    أحمد-->C;
     B-->D;
     C-->D;
 ```
+<div dir="rtl">
+كلام عربي
+
+بداية end
+
+start نهاية
+
+طرف middle طرف
+
+side وسط side
+</div>

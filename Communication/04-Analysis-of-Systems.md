@@ -50,9 +50,11 @@ $P(v) = { \frac{1}{\sqrt{2\pi\sigma^2}} } e^{ \frac{-v^2}{2\sigma^2} }$
 power thermal noise:
 
 ```math
+\displaylines{
 v^{2}_{rms} = 4kTRB \newline
 B \equiv \text{bandwidth} \newline
 T \equiv \text{Temperature in Kelvin}
+}
 ```
 
 ---
@@ -101,9 +103,11 @@ if ACF is 𝛿(𝜏) -> PEAK Randomness ![](../static/absolute-peak.jpg)
 #### as a ratio of average noise power
 
 ```math
+\displaylines{
 N_f = N_o/N_i \newline
 N_f = 1 + \Delta N/N_i \newline
 \Delta N \equiv \text {added system noise}
+}
 ```
 
 output noise is ALWAYS greater than or equal to input noise

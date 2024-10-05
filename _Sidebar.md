@@ -1,4 +1,4 @@
-Table of contents:
+Table of Contents:
 
 - Control
   - [02 Transfer Functions](02-Transfer-Functions)

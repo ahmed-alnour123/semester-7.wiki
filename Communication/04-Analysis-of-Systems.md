@@ -86,7 +86,7 @@ Additive White Gaussian Noise (AWGN)
 
 ACF: Auto Correlation Function
 
-if ACF is 𝛿(𝜏) -> PEAK Randomness ![](../static/absolute-peak.jpg)
+if ACF is 𝛿(𝜏) -> PEAK Randomness ![](https://raw.githubusercontent.com/wiki/ahmed-alnour123/semester-7/static/absolute-peak.jpg)
 
 ### Signal to Noise Ratio (SNR)
 

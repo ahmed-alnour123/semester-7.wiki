@@ -52,4 +52,4 @@ we have 2 states in any system:
 1. transient state
 1. steady state
 
-in Control, we care about _transient state_ to insure it's stability
+in Control, we care about _transient state_ to insure it's stability, with respect to initial conditions

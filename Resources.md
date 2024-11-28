@@ -4,9 +4,9 @@
 
 lorem ipsum
 
-### links
+### Links
 
-[Neso playlist](https://youtube.com/playlist?list=PLBlnK6fEyqRiw-GZRqfnlVIBz9dxrqHJS&si=UHt3r5WnIzOQ_KX0)
+- [Neso playlist](https://youtube.com/playlist?list=PLBlnK6fEyqRiw-GZRqfnlVIBz9dxrqHJS&si=UHt3r5WnIzOQ_KX0)
 
 ## Assembly:
 
@@ -14,15 +14,15 @@ lorem ipsum
 
 lorem ipsum
 
-### links
+### Links
 
-[LowLevelLearning Tutorial](https://youtu.be/jPDiaZS-2ok?si=9U_aww2lorpXXCNd)
-[LowLevelLearning Tutorial part 2](https://www.youtube.com/watch?v=vGL4qGVyK-U)
-[quick guide](https://www.tutorialspoint.com/assembly_programming/assembly_quick_guide.htm)
-[good playlist](https://youtube.com/playlist?list=PLmxT2pVYo5LB5EzTPZGfFN0c2GDiSXgQe&si=IpMutOqI8SUYvqDh)
-[system call table](https://chromium.googlesource.com/chromiumos/docs/+/master/constants/syscalls.md#x86-32_bit)
+- [LowLevelLearning Tutorial](https://youtu.be/jPDiaZS-2ok?si=9U_aww2lorpXXCNd)
+- [LowLevelLearning Tutorial part 2](https://www.youtube.com/watch?v=vGL4qGVyK-U)
+- [quick guide](https://www.tutorialspoint.com/assembly_programming/assembly_quick_guide.htm)
+- [good playlist](https://youtube.com/playlist?list=PLmxT2pVYo5LB5EzTPZGfFN0c2GDiSXgQe&si=IpMutOqI8SUYvqDh)
+- [system call table](https://chromium.googlesource.com/chromiumos/docs/+/master/constants/syscalls.md#x86-32_bit)
 
-### programs
+### Programs
 
 - **_Nasm_**: assembler program
 - **_cgasm_**: is an awesome program to display assembly commands documentation

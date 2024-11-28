@@ -20,13 +20,15 @@ sometimes it's impractical to obtain white box model for complex systems, so we:
 > baseband ≡ a signal on it's original frequency <br/>
 > RF ≡ Radio Frequency, e.g. AM & FM <br/>
 
-baseband --RF modulation--↦ higher frequencies
+```mermaid
+baseband -->|RF modulation| higher frequencies
+```
 
 ---
 
 ## Linear Systems
 
-- |Vo| ∝ |Vi|
+- |V<sub>o</sub>| ∝ |V<sub>i</sub>|
 - if (input is sinusoidal) -> output is also sinusoidal with same frequency but can vary in: amplitude or phase shift
 
 ## Filters

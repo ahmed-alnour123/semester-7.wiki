@@ -12,7 +12,7 @@ energy loss through channels
   e.g. all power systems
 - adjacent channels, of same or near frequency
 
-interface can be
+interference can be
 
 - intentional (jamming)
 - unintentional

@@ -1,4 +1,4 @@
-# Analysis of Systems
+# Interference and Noise
 
 interference -> reduce QoS (Quality of Service)
 

@@ -1,4 +1,4 @@
-## Overview
+## Lectures Overview
 
 - Introduction
 - Analysis of Signals
@@ -12,3 +12,8 @@
 - Angle Modulation
 - Pulse Communication
 - Pulse Code Modulation
+
+# Lecture 1 - Introduction
+
+- communication is essential in order to convey information
+- information can be of different sorts of data

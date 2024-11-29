@@ -35,6 +35,8 @@ flowchart TD
     angle --> Frequency & Phase
 ```
 
+![](https://raw.githubusercontent.com/wiki/ahmed-alnour123/semester-7/static/diagram-modulation-types.png)
+
 ### Modulators and Demodulators (Detectors)
 
 ```mermaid
@@ -45,6 +47,8 @@ flowchart TD
     mod --> nlam["Non Linear AM"] & lin-am["Linear AM"] & Balanced & dbl["Double Balanced <br> (Ring)"]
     demod --> sync["Synchronous <br> (coherent)"] & async["Envelope<br>(asynchronous/<br>non-coherent)"]
 ```
+
+![](https://raw.githubusercontent.com/wiki/ahmed-alnour123/semester-7/static/diagram-modulator-demodulators.png)
 
 ## Comparisons
 

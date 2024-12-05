@@ -1,3 +1,14 @@
+## Control
+
+### Overview
+
+the best
+
+### Links:
+
+[Neso Control Playlist](https://youtube.com/playlist?list=PLBlnK6fEyqRhqzJT87LsdQKYZBC93ezDo&si=dl761uYcW-BbUrie)
+[Neso Modelling Playlist](https://youtube.com/playlist?list=PLBlnK6fEyqRjJX8dN7-tHsDePtmTsRkYE&si=aY_TtRdQ3XDi09I-)
+
 ## Analogue:
 
 ### Overview

@@ -1,9 +1,5 @@
 ## Control
 
-### Overview
-
-the best
-
 ### Links:
 
 [Neso Control Playlist](https://youtube.com/playlist?list=PLBlnK6fEyqRhqzJT87LsdQKYZBC93ezDo&si=dl761uYcW-BbUrie)
@@ -11,19 +7,11 @@ the best
 
 ## Analogue:
 
-### Overview
-
-lorem ipsum
-
 ### Links
 
 - [Neso playlist](https://youtube.com/playlist?list=PLBlnK6fEyqRiw-GZRqfnlVIBz9dxrqHJS&si=UHt3r5WnIzOQ_KX0)
 
 ## Assembly:
-
-### Overview
-
-lorem ipsum
 
 ### Links
 
@@ -37,3 +25,9 @@ lorem ipsum
 
 - **_Nasm_**: assembler program
 - **_cgasm_**: is an awesome program to display assembly commands documentation
+
+## CAD:
+
+### Links
+
+- [Formulation of Nodal Matrices](https://youtu.be/bidIAsFar7g)

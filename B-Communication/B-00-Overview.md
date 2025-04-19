@@ -77,11 +77,11 @@ flowchart TD
 
 ### Envelope Modulation: DSB-SC vs SSB vs AM vs VSB
 
-| DSB-SC                      | SSB               | AM                                 | VSB              |
-| --------------------------- | ----------------- | ---------------------------------- | ---------------- |
-| carrier supressed           | carrier supressed | included                           | kinda included\* |
-| 2 sidebands                 | 1 sideband        | 2 sidebands + carrier              | 2\* sidebands    |
-| $v(t) = m(t)cos(2\pi f_c t$ | ---               | $v(t) = (A_c+m(t))cos(2\pi f_c t)$ | ---              |
+| DSB-SC                       | SSB               | AM                                 | VSB              |
+| ---------------------------- | ----------------- | ---------------------------------- | ---------------- |
+| carrier supressed            | carrier supressed | included                           | kinda included\* |
+| 2 sidebands                  | 1 sideband        | 2 sidebands + carrier              | 2\* sidebands    |
+| $v(t) = m(t)cos(2\pi f_c t)$ | ---               | $v(t) = (A_c+m(t))cos(2\pi f_c t)$ | ---              |
 
 \*) one side is transmitted and a vestige of the other is transmitted with controlled amount of carrier frequency
 

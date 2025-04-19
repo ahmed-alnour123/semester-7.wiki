@@ -77,22 +77,24 @@ flowchart TD
 
 ### Envelope Modulation: DSB-SC vs SSB vs AM vs VSB
 
-| DSB-SC            | SSB               | AM                    | VSB              |
-| ----------------- | ----------------- | --------------------- | ---------------- |
-| carrier supressed | carrier supressed | included              | kinda included\* |
-| 2 sidebands       | 1 sideband        | 2 sidebands + carrier | 2\* sidebands    |
+| DSB-SC                      | SSB               | AM                                 | VSB              |
+| --------------------------- | ----------------- | ---------------------------------- | ---------------- |
+| carrier supressed           | carrier supressed | included                           | kinda included\* |
+| 2 sidebands                 | 1 sideband        | 2 sidebands + carrier              | 2\* sidebands    |
+| $v(t) = m(t)cos(2\pi f_c t$ | ---               | $v(t) = (A_c+m(t))cos(2\pi f_c t)$ | ---              |
 
 \*) one side is transmitted and a vestige of the other is transmitted with controlled amount of carrier frequency
 
 ### Synchronous vs Asynchronous Detectors
 
-| Synchronous Detectors                          | Asynchronous Detectors |
-| ---------------------------------------------- | ---------------------- |
-| work with DSB-SC                               | can't work with DSB-SC |
-| require additional circuit for synchronization | ---                    |
-| ---                                            | simpler                |
-| more sensitive                                 | ---                    |
-| ---                                            | add distortion         |
+| Synchronous Detectors                                                                      | Asynchronous Detectors                                                                      |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- |
+| work with DSB-SC                                                                           | can't work with DSB-SC                                                                      |
+| require additional circuit for synchronization                                             | ---                                                                                         |
+| ---                                                                                        | simpler                                                                                     |
+| more sensitive                                                                             | ---                                                                                         |
+| ---                                                                                        | add distortion                                                                              |
+| ![](https://raw.githubusercontent.com/wiki/ahmed-alnour123/semester-7/static/sync-dem.png) | ![](https://raw.githubusercontent.com/wiki/ahmed-alnour123/semester-7/static/async-mod.png) |
 
 ### Pulse Modulation: PAM vs PWM vs PPM
 

@@ -140,3 +140,5 @@ See Lecture 11 slide 8
 | PPM            | Pulse Position Modulation         | ---                                                                                                    |
 | PCM            | Pulse Code Modulation             | ---                                                                                                    |
 | Bit Error Rate | BER                               | The quality of the generated digital signal                                                            |
+| MUX            | Multiplexer                       | ---                                                                                                    |
+| M2M            | Machine to Machine                | ---                                                                                                    |
